@@ -1,5 +1,11 @@
 # Ember Coast Kart GP
 
+[![make.fun competition](https://make.fun/badge/best-kart-racer-game-20261222-1600.svg)](https://make.fun/bounty/best-kart-racer-game-20261222-1600)
+[![make.fun rank](https://make.fun/badge/best-kart-racer-game-20261222-1600/bbrightpv/ember-coast-kart-gp/rank.svg)](https://make.fun/bounty/best-kart-racer-game-20261222-1600)
+[![make.fun reward](https://make.fun/badge/best-kart-racer-game-20261222-1600/bbrightpv/ember-coast-kart-gp/reward.svg)](https://make.fun/bounty/best-kart-racer-game-20261222-1600)
+
+Entered in the make.fun bounty: https://make.fun/bounty/best-kart-racer-game-20261222-1600
+
 A complete kart racer that plays offline in a desktop browser from its
 own static files — no network request, no build step, no image or sound
 assets. Every kart, palm, lighthouse and sunset is canvas vector art;
